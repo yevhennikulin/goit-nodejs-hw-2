@@ -1,0 +1,23 @@
+# All MD except README
+*.md
+!README.md
+!**/README.md
+
+# OS
+.DS_Store
+
+# Dependencies
+node_modules/
+
+# Env
+.env
+
+# Build
+dist/
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
